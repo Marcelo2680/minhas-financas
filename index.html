@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f766e">
+<title>Minhas Finanças</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header><h1 id="titulo">Minhas Finanças</h1><input type="month" id="mes" aria-label="Mês" hidden></header>
+<main id="tela"></main>
+<nav aria-label="Telas">
+  <button data-aba="hoje"><span aria-hidden="true">🏠</span>Início</button>
+  <button data-aba="guardar"><span aria-hidden="true">🎯</span>Metas</button>
+  <button data-aba="lancar"><span aria-hidden="true">＋</span>Anotar</button>
+  <button data-aba="evolucao"><span aria-hidden="true">📈</span>Evolução</button>
+  <button data-aba="mais"><span aria-hidden="true">⚙️</span>Ajustes</button>
+</nav>
+<div id="aviso" role="status" aria-live="polite" hidden></div>
+<dialog id="dlg">
+  <form method="dialog" id="fDlg">
+    <label id="dlgTxt" for="dlgValor"></label>
+    <input id="dlgValor" inputmode="decimal" autocomplete="off">
+    <div class="duo"><button value="nao" formnovalidate>Cancelar</button><button value="ok" class="pri">Confirmar</button></div>
+  </form>
+</dialog>
+<script src="dados.js"></script>
+<script src="regras.js"></script>
+<script src="telas.js"></script>
+</body>
+</html>
